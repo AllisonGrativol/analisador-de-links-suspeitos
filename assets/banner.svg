@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Analisador de Links Suspeitos — MVP funcional">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0b2e"/>
+      <stop offset="0.6" stop-color="#4a1025"/>
+      <stop offset="1" stop-color="#7f1d1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#fundo)"/>
+  <!-- elo de corrente sob uma lupa, com alerta -->
+  <g fill="none" stroke="#fca5a5" stroke-width="10" opacity="0.85">
+    <rect x="905" y="105" width="110" height="58" rx="29" transform="rotate(-35 960 134)"/>
+    <rect x="975" y="150" width="110" height="58" rx="29" transform="rotate(-35 1030 179)"/>
+  </g>
+  <circle cx="1000" cy="140" r="78" fill="none" stroke="#fbbf24" stroke-width="9"/>
+  <line x1="1058" y1="198" x2="1115" y2="255" stroke="#fbbf24" stroke-width="14" stroke-linecap="round"/>
+  <g>
+    <path d="M1000 92 L1042 168 L958 168 Z" fill="#f59e0b" stroke="#fff7ed" stroke-width="4" stroke-linejoin="round"/>
+    <text x="1000" y="158" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#451a03" text-anchor="middle">!</text>
+  </g>
+  <text x="70" y="112" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#ffffff">Analisador de Links Suspeitos</text>
+  <text x="72" y="162" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" fill="#fecaca">Sinais de phishing no texto da URL — offline, sem clicar</text>
+  <text x="72" y="202" font-family="Consolas, Menlo, monospace" font-size="20" fill="#fcd34d">python3 src/main.py --exemplo</text>
+  <g>
+    <rect x="72" y="230" width="215" height="40" rx="20" fill="#dc2626"/>
+    <circle cx="98" cy="250" r="7" fill="#ffffff"/>
+    <text x="114" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">MVP FUNCIONAL</text>
+  </g>
+  <text x="308" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" fill="#fecaca">21 testes passando · Python · sem dependências</text>
+<g aria-label="logotipo"><rect x="1088" y="18" width="94" height="94" rx="24" fill="#c2410c" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/><text x="1135" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">⚠</text></g>
+</svg>
